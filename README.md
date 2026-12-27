@@ -146,6 +146,13 @@ The hosted solutions aren't hosted by OpenBB and can be disabled by the author o
 <img width="600" src="https://github.com/user-attachments/assets/e6e31c67-781f-419b-91d4-e8d7a081b0ec" />
 
 
+**YieldTerminal Pro – TJX guidance changes**: Local table comparing two reported outlooks for the same fiscal period, with both source sentences and SEC filing links.
+- Open source: [Python backend and setup](https://github.com/boshroid/yieldterminal-sec-data/tree/main/examples/openbb)
+- API required: No key for the TJX sample. Runs locally using Python's standard library.
+- Author: [boshroid](https://github.com/boshroid)
+
+---
+
 ### Mock Data
 
 This section highlights mock apps built for learning and prototyping inside the Workspace.
